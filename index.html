@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PixPix, a JavaScript pixel art editor.</title>
+    <meta charset="utf-8">
+    <style>
+        canvas {
+            overflow: hidden;
+            image-rendering: pixelated;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            display: flex;
+            background-color: gray;
+        }
+        .center-zoom {
+            top: 50%;
+            left: 50%;
+            width: 50%;
+            height: 50%;
+            position: absolute;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="center-zoom">
+    <canvas id="bg" width="16" height="16"></canvas>
+    </div>
+</body>
+</html>
+
+<script src="src/main.js"></script>
